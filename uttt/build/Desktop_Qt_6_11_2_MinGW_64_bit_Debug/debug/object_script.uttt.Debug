@@ -1,0 +1,14 @@
+debug/boardwidget.o
+debug/cellbutton.o
+debug/main.o
+debug/mainwindow.o
+debug/smallboardwidget.o
+debug/superboardwidget.o
+debug/ttt_logic.o
+debug/ult_ttt.o
+debug/qrc_resources.o
+debug/moc_boardwidget.o
+debug/moc_cellbutton.o
+debug/moc_mainwindow.o
+debug/moc_smallboardwidget.o
+debug/moc_superboardwidget.o

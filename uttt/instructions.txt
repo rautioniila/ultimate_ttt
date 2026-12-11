@@ -1,0 +1,43 @@
+			ULTIMATE RISTINOLLA - PELIOHJE
+
+==============================================================================================================================================================================
+
+
+
+PELIN TAVOITE
+
+Pelilauta koostuu 3x3-kokoisesta suurlaudasta, jonka jokainen ruutu on oma 
+pieni ristinollalauta. Voitat pelin saamalla kolme pientä osalautaa voitettua  
+peräkkäin vaaka-, pysty- tai vinoriviin, kuten normaalissa ristinollassa.
+
+
+
+PELIN KULKU/SÄÄNNÖT
+
+1. Pelaaja X aloittaa valitsemalla vapaasti minkä tahansa pienen ruudun
+   mistä tahansa osalaudasta.
+
+2. Pelaajan valitsema pieni ruutu määrää sen, mihin suurlaudan osalautaan 
+   vastustajan on pelattava seuraavaksi. (Esim. jos pelaat osalaudan oikeaan yläkulmaan, 
+   vastustajan on pelattava koko pelilaudan oikean yläkulman osalautaan.)
+
+3. Jos vastustaja ohjataan osalautaan, joka on jo voitettu 
+   tai täynnä, hän saa valita seuraavan siirtonsa vapaasti mistä tahansa 
+   keskeneräisestä osalaudasta.
+
+4. Kun pelaaja saa kolme omaa merkkiään riviin 
+   pienessä osalaudassa, hän voittaa kyseisen osalaudan.
+
+
+
+KÄYTTÖLIITTYMÄ
+
+- Keltainen korostus: Osoittaa osalaudan, johon seuraava siirto on tehtävä. 
+  Jos korostusta ei ole, voit pelata mihin tahansa vapaaseen osalautaan.
+
+- Tila-teksti: Kertoo vuorossa olevan pelaajan (X tai O) sekä pelin 
+  päättyessä voittajan tai tasapelin. Teksti löytyy ruudun vasemmasta alareunasta.
+
+- Reset: Nollaa pelilaudan ja aloittaa uuden pelin alusta.
+
+- Quit: Sulkee pelin.

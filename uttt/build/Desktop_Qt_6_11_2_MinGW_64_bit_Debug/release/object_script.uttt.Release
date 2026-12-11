@@ -1,0 +1,14 @@
+release/boardwidget.o
+release/cellbutton.o
+release/main.o
+release/mainwindow.o
+release/smallboardwidget.o
+release/superboardwidget.o
+release/ttt_logic.o
+release/ult_ttt.o
+release/qrc_resources.o
+release/moc_boardwidget.o
+release/moc_cellbutton.o
+release/moc_mainwindow.o
+release/moc_smallboardwidget.o
+release/moc_superboardwidget.o
